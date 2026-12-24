@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Energy Recovery Monitor — an open-source prototype for monitoring industrial energy consumption and recovery.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Energy Recovery Monitor | Open-source energy insights</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--text:#edf4ff;--muted:#a8b7cc;--accent:#6ee7b7;--line:#26364e}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#183b43 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+    .brand{font-weight:750;letter-spacing:.2px}.tag{color:var(--accent);font-size:.85rem}.hero{padding:88px 0 72px;max-width:800px}
+    h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.04;letter-spacing:-.05em;margin:16px 0 22px}
+    p{color:var(--muted)}.lead{font-size:1.2rem;max-width:680px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    a.btn{display:inline-block;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:700;background:var(--accent);color:#092019}
+    a.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:30px 0 72px}
+    .card{background:linear-gradient(160deg,#17263a,var(--panel));border:1px solid var(--line);border-radius:16px;padding:22px}
+    .card h2{font-size:1.1rem;margin:0 0 8px}.card p{margin:0}.section{padding:20px 0 58px}
+    .section h2{font-size:2rem;letter-spacing:-.03em}.note{border-left:3px solid var(--accent);padding:12px 18px;background:#102329;border-radius:0 10px 10px 0}
+    footer{border-top:1px solid var(--line);padding:26px 0 42px;color:var(--muted);font-size:.9rem}
+    code{color:var(--accent);background:#0a1724;padding:3px 6px;border-radius:5px}
+  </style>
+</head>
+<body>
+  <header class="wrap nav"><div class="brand">⚡ Energy Recovery Monitor</div><div class="tag">OPEN SOURCE · EARLY PROTOTYPE</div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="tag">MEASURE · UNDERSTAND · IMPROVE</div>
+      <h1>Make wasted energy easier to see.</h1>
+      <p class="lead">Energy Recovery Monitor is an open-source software prototype that helps explore industrial energy consumption, estimated recoverable energy, and actual recovery through a simple interactive dashboard.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/Rohith9894/myproject">Explore the GitHub project ↗</a>
+        <a class="btn secondary" href="https://github.com/Rohith9894/myproject#run-locally">Run it locally</a>
+      </div>
+    </section>
+    <section class="grid" aria-label="Project capabilities">
+      <article class="card"><h2>📊 Energy overview</h2><p>Compare energy consumed, estimated recoverable energy, and energy actually recovered.</p></article>
+      <article class="card"><h2>📈 Interactive dashboard</h2><p>Explore daily trends and filter the illustrative dataset by machine.</p></article>
+      <article class="card"><h2>💡 Actionable signals</h2><p>Review simple rule-based prompts when recovery efficiency is low.</p></article>
+    </section>
+    <section class="section">
+      <h2>Built as a practical starting point</h2>
+      <p>The project uses Python, Streamlit, Pandas, and Plotly. It includes sample data, calculation utilities, basic tests, and setup instructions so contributors can run and extend it.</p>
+      <div class="note"><strong>Prototype status:</strong> The included readings are illustrative sample data. This repository is not connected to live industrial sensors and does not control machinery. Real deployments require validated measurements, engineering review, and appropriate safety controls.</div>
+    </section>
+    <section class="section">
+      <h2>Contribute and build with us</h2>
+      <p>Ideas for the next iteration include sensor integration, live data storage, machine-specific alerts, and predictive estimates of recoverable energy.</p>
+      <a class="btn" href="https://github.com/Rohith9894/myproject/issues">View the code and contribute ↗</a>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Energy Recovery Monitor · Open source under the MIT License · <a href="https://github.com/Rohith9894/myproject" style="color:var(--accent)">GitHub</a></div></footer>
+</body>
+</html>
